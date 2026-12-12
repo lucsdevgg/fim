@@ -85,7 +85,7 @@ export default function Home() {
         {route.view === "como-funciona" && <HowItWorks navigate={navigate} />}
       </main>
 
-      <footer className="mt-auto border-t border-zinc-800/80 bg-zinc-950 pb-[env(safe-area-inset-bottom)]">
+      <footer className="mt-auto border-t border-zinc-800/80 bg-zinc-950 pb-[calc(env(safe-area-inset-bottom)+4.75rem)] sm:pb-[env(safe-area-inset-bottom)]">
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center justify-between gap-2 px-4 py-4 text-[13px] leading-relaxed text-zinc-400 sm:flex-row">
           <p>
             Fim! — avisos de conclusão para agentes de IA. Push via{" "}
