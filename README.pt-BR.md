@@ -11,14 +11,14 @@
 Painel web + app Android + API REST, num app só. Sem cadastro, sem login, sem rastreamento.
 
 [![Site](https://img.shields.io/badge/site-fim--flax.vercel.app-16A34A?logo=vercel&logoColor=white)](https://fim-flax.vercel.app)
-[![Release](https://img.shields.io/github/v/release/lucasgabrieldevgg/fim?label=release&color=16A34A&logo=android&logoColor=white)](https://github.com/lucasgabrieldevgg/fim/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/lucasgabrieldevgg/fim/fim.apk?label=downloads%20fim.apk&color=16A34A)](https://github.com/lucasgabrieldevgg/fim/releases/latest)
-[![CI](https://img.shields.io/github/actions/workflow/status/lucasgabrieldevgg/fim/android.yml?branch=main&label=android&color=16A34A)](https://github.com/lucasgabrieldevgg/fim/actions/workflows/android.yml)
+[![Release](https://img.shields.io/github/v/release/lucsdevgg/fim?label=release&color=16A34A&logo=android&logoColor=white)](https://github.com/lucsdevgg/fim/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/lucsdevgg/fim/fim.apk?label=downloads%20fim.apk&color=16A34A)](https://github.com/lucsdevgg/fim/releases/latest)
+[![CI](https://img.shields.io/github/actions/workflow/status/lucsdevgg/fim/android.yml?branch=main&label=android&color=16A34A)](https://github.com/lucsdevgg/fim/actions/workflows/android.yml)
 [![License](https://img.shields.io/badge/license-MIT-16A34A)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-16-16A34A?logo=nextdotjs&logoColor=white)](web)
 [![Android](https://img.shields.io/badge/Android-8.0%2B%20%C2%B7%20~5%20MB-16A34A?logo=android&logoColor=white)](android)
 
-[**Abrir o app**](https://fim-flax.vercel.app) · [**Baixar o APK**](https://github.com/lucasgabrieldevgg/fim/releases/latest) · [**Como funciona**](https://fim-flax.vercel.app/#/como-funciona)
+[**Abrir o app**](https://fim-flax.vercel.app) · [**Baixar o APK**](https://github.com/lucsdevgg/fim/releases/latest) · [**Como funciona**](https://fim-flax.vercel.app/#/como-funciona)
 
 </div>
 
@@ -42,7 +42,7 @@ curl -s -X POST https://fim-flax.vercel.app/api/notify \
 | | O que faz | Onde |
 |---|---|---|
 | 🌐 **Painel web** | Landing, painel ao vivo (SSE + polling), alarme opcional, histórico, instruções prontas para colar no agente, PWA instalável — e a API REST. | [`web/`](web) · [fim-flax.vercel.app](https://fim-flax.vercel.app) |
-| 📱 **App Android** | Cria o código dentro do app, escuta o canal em tempo real e avisa como notificação — **com o app fechado e a tela apagada**. ~5 MB, sem Google services. | [`android/`](android) · [APK](https://github.com/lucasgabrieldevgg/fim/releases/latest) |
+| 📱 **App Android** | Cria o código dentro do app, escuta o canal em tempo real e avisa como notificação — **com o app fechado e a tela apagada**. ~5 MB, sem Google services. | [`android/`](android) · [APK](https://github.com/lucsdevgg/fim/releases/latest) |
 | 🔁 **Fork do ntfy (1.x)** | A versão 1.x do app era um fork do ntfy-android (Apache 2.0). Mantido por créditos e para quem usa. | [`android-ntfy-fork/`](android-ntfy-fork) |
 
 ## Como funciona
@@ -71,18 +71,18 @@ não o tem não recebe nada.
 
 ## Instalar o app Android
 
-1. Baixe o **`fim.apk`** na [última release](https://github.com/lucasgabrieldevgg/fim/releases/latest).
+1. Baixe o **`fim.apk`** na [última release](https://github.com/lucsdevgg/fim/releases/latest).
 2. Instale (fora da Play Store, o Android pede para liberar "fontes desconhecidas").
 3. Toque em **Criar um código agora** → **Começar a escutar**.
 
 Os APKs são assinados no CI com o certificado do Fim! (a chave fica nos secrets do
 repositório, nunca no git), então atualizar instala por cima sem perder nada.
 
-- Da [`v1.25.2-fim.1`](https://github.com/lucasgabrieldevgg/fim/releases/tag/v1.25.2-fim.1)
-  (fork do ntfy) até a [`v7.0.0`](https://github.com/lucasgabrieldevgg/fim/releases/tag/v7.0.0):
+- Da [`v1.25.2-fim.1`](https://github.com/lucsdevgg/fim/releases/tag/v1.25.2-fim.1)
+  (fork do ntfy) até a [`v7.0.0`](https://github.com/lucsdevgg/fim/releases/tag/v7.0.0):
   mesmo certificado, um instalava sobre o outro.
 - A `v7.0.0` saiu assinada com a chave de debug do CI (erro de build). Quem tem a 2.x (ou
-  anterior) instala a [`v7.0.1`](https://github.com/lucasgabrieldevgg/fim/releases/tag/v7.0.1)
+  anterior) instala a [`v7.0.1`](https://github.com/lucsdevgg/fim/releases/tag/v7.0.1)
   por cima, normal; quem chegou a instalar a 7.0.0 precisa **desinstalar** uma vez, porque ela
   usava outra chave. Da 7.0.1 em diante, só atualizar por cima.
 
@@ -150,7 +150,7 @@ fim/
 - **ntfy / ntfy-android** — [Philipp C. Heckel (binwiederhier)](https://github.com/binwiederhier),
   Apache 2.0. O push em tempo real roda sobre a infra pública do [ntfy.sh](https://ntfy.sh);
   considere [apadrinhar o projeto](https://github.com/sponsors/binwiederhier).
-- O polimento de UI e código aplicou a skill [craftsmanship](https://github.com/lucasgabrieldevgg/theskill).
+- O polimento de UI e código aplicou a skill [craftsmanship](https://github.com/lucsdevgg/theskill).
 - Este projeto já existiu em três repositórios (`fim`, `fim-app`, `fim-android`); todos foram
   fundidos aqui. O histórico completo está em [docs/RELEASES.md](docs/RELEASES.md).
 - O deploy da web foi feito pela Vercel CLI (`vercel deploy --prod` a partir da raiz do repo,
