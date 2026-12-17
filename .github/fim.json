@@ -1,0 +1,60 @@
+[
+ {
+  "tag": "v7.0.2",
+  "name": "Fim! v7.0.2 — app and site icon with the brand check",
+  "body": "Small visual release: the Android app and the web panel now use the Fim! brand\ncheck as their icon, so the app is recognisable at a glance on the home screen\nand in the browser tab.\n\n## Download\n- `fim-v7.0.2.apk` — Android 8.0+ (minSdk 26), 4.8 MB, signed with the Fim! certificate.\n- `fim.apk` is the same file under a permanent name (stable download link).\n\nInstall over any previous version — same package (`gg.lucasgabrieldevgg.fim`),\nsame signing certificate, nothing to uninstall. Coming from v7.0.0 specifically,\nsee the one-time uninstall note in the v7.0.1 release.\n\nWeb panel and API: https://fim-flax.vercel.app\n\n**Full changelog:** https://github.com/lucsdevgg/fim/compare/v7.0.1...v7.0.2\n\n---\nResumo em português: o ícone do app Android e do site agora é o check da marca\ndo Fim!. Instale por cima da versão anterior, sem desinstalar nada.\n",
+  "expected_assets": [
+   "fim-v7.0.2.apk",
+   "fim.apk"
+  ],
+  "mode": "full"
+ },
+ {
+  "tag": "v7.0.1",
+  "name": null,
+  "body": null,
+  "expected_assets": [],
+  "mode": "fim-adjust",
+  "prev": "v7.0.0"
+ },
+ {
+  "tag": "v7.0.0",
+  "name": null,
+  "body": null,
+  "expected_assets": [],
+  "mode": "fim-adjust",
+  "prev": "v2.1.1"
+ },
+ {
+  "tag": "v2.1.1",
+  "name": null,
+  "body": null,
+  "expected_assets": [],
+  "mode": "fim-adjust",
+  "prev": "v2.1.0"
+ },
+ {
+  "tag": "v2.1.0",
+  "name": null,
+  "body": null,
+  "expected_assets": [],
+  "mode": "fim-adjust",
+  "prev": "v2.0.0"
+ },
+ {
+  "tag": "v2.0.0",
+  "name": null,
+  "body": null,
+  "expected_assets": [],
+  "mode": "fim-adjust",
+  "prev": "v1.25.2-fim.1"
+ },
+ {
+  "tag": "v1.25.2-fim.1",
+  "name": null,
+  "body": null,
+  "expected_assets": [],
+  "mode": "fim-adjust",
+  "prev": null
+ }
+]
