@@ -99,7 +99,16 @@ export default function Home() {
             </a>{" "}
             (open source).
           </p>
-          <p>Deixe a aba aberta e configure o som do jeito que preferir.</p>
+          <p>
+            Deixe a aba aberta e configure o som do jeito que preferir.{" "}
+            <a href="/privacy.html" className="fim-link text-zinc-300 hover:text-zinc-100">
+              Privacidade
+            </a>{" "}
+            ·{" "}
+            <a href="/terms.html" className="fim-link text-zinc-300 hover:text-zinc-100">
+              Termos
+            </a>
+          </p>
         </div>
       </footer>
 

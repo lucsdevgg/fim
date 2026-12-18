@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade — Fim!</title>
+<meta name="description" content="Como o Fim! trata seus dados: código como chave, histórico de avisos e repasse ao ntfy.sh.">
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.65}a{color:inherit}</style>
+</head>
+<body>
+
+<h1>Privacidade — Fim!</h1>
+<p><em>Última atualização: 2026-12-18. Esta página descreve o que o código realmente faz; não é aconselhamento jurídico.</em></p>
+<h2>Sem cadastro; o código é a chave</h2>
+<p>Não há conta nem login. Você gera um código de canal e quem tiver esse código pode enviar avisos para ele e recebê-los. Guarde o código como uma senha.</p>
+<h2>O que é guardado</h2>
+<ul>
+<li><strong>No servidor:</strong> os códigos criados e o histórico de avisos (código, título, mensagem e horário) em banco de dados (Prisma/SQLite), para o painel mostrar o histórico. Você pode apagar o histórico do seu código pelo painel.</li>
+<li><strong>No seu navegador</strong> (localStorage): códigos recentes, histórico local do painel, preferência de som/alarme. Limpar os dados do site apaga isso.</li>
+</ul>
+<h2>Repasse ao ntfy.sh</h2>
+<p>Para o push chegar ao celular, cada aviso (código do canal, título e mensagem) é repassado ao <a href="https://ntfy.sh">ntfy.sh</a>, serviço público e open-source de notificações. O painel aberto também escuta o canal direto no ntfy.sh em tempo real. Não coloque segredos no título ou na mensagem do aviso.</p>
+<h2>Sem anúncios nem rastreamento</h2>
+<p>Sem cookies de publicidade ou analytics. A hospedagem (Vercel) processa registros padrão de requisição. Notificações do sistema só são pedidas com a sua permissão no navegador.</p>
+<h2>Contato</h2>
+<p>Dúvidas ou pedidos de remoção: abra uma issue em <a href="https://github.com/lucsdevgg/fim">github.com/lucsdevgg/fim</a>.</p>
+<p><a href="/">← Voltar ao Fim!</a> · <a href="/terms.html">Termos</a></p>
+
+</body>
+</html>

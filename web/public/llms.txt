@@ -1,0 +1,17 @@
+# Fim!
+
+> O aviso de tarefa concluída do seu agente de IA: a última ação do agente é uma requisição REST (POST /api/notify) e você recebe a notificação na hora — no painel web (com alarme opcional) e no celular pelo app Android. Sem cadastro, sem login: o código do canal é a sua chave.
+
+Site: https://fim-lucsdevgg.vercel.app/
+Código-fonte (MIT): https://github.com/lucsdevgg/fim
+App Android (APK): https://github.com/lucsdevgg/fim/releases/latest
+
+## Páginas principais
+- Início / gerar código: https://fim-lucsdevgg.vercel.app/
+- Como funciona: https://fim-lucsdevgg.vercel.app/#/como-funciona
+- Privacidade: https://fim-lucsdevgg.vercel.app/privacy.html
+- Termos: https://fim-lucsdevgg.vercel.app/terms.html
+
+## Para agentes de IA
+- POST https://fim-lucsdevgg.vercel.app/api/notify com JSON {"code":"<seu-codigo>","title":"...","message":"..."} (título até 120 caracteres, mensagem até 1000; limite de 30 avisos/min por código).
+- O aviso fica no histórico do painel e é repassado ao ntfy.sh, que entrega o push.
